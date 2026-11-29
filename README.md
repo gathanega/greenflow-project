@@ -236,7 +236,7 @@ sudo apt update && sudo apt install -y python3-venv ffmpeg
 
 # Ambil kode
 git clone https://github.com/gathanega/greenflow-project.git
-cd greenflow-project/greenflow-project/greenflow/server
+cd greenflow-project/greenflow/server
 
 # Virtual environment + dependensi Python
 python3 -m venv venv
